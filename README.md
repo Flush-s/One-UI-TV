@@ -2,43 +2,72 @@
 
 # One UI TV
 
-English · [Русский](README.ru.md)
+**English**　·　[Русский](README.ru.md)
 
-**[3.0.1 · Release notes](docs/release-3.0.1.md)**　·　**Android TV 12+**　·　**Kotlin**　·　**MIT**
+**Press Home. See your favourites.**
+
+[![Android CI](https://github.com/Flush-s/One-UI-TV/actions/workflows/android.yml/badge.svg?branch=main)](https://github.com/Flush-s/One-UI-TV/actions/workflows/android.yml)　[**v3.0.1**](docs/release-3.0.1.md)　·　Android TV 12+　·　Kotlin　·　[MIT](LICENSE)
+
+![One UI TV home on TCL 50P7K with a northern lights wallpaper and seven favourites](docs/screens/01-home.png)
 
 🚀 Take back control of your TV. Replace the cluttered Google TV home screen with a fast, elegant, fully customizable launcher. Liquid Glass aesthetics, dynamic wallpapers, smart controls and zero ads. Open source. No root required.
 
+[**Build**](docs/building.md)　·　[**Install**](docs/installation.md)　·　[**Remote guide**](docs/customization.md)　·　[**Restore Home**](docs/restore.md)
+
 </div>
 
-## Quick start
+## From four shortcuts to a home screen of your own
 
-1. [Build the APK](docs/building.md) with JDK 17 and Gradle 8.10.2.
-2. [Install and test](docs/installation.md) the app while keeping your existing Home available.
-3. Press and hold **OK** on an app to move it, hide it or add it to a folder. Choose **Добавить** to pin another app.
+One UI TV started on a TCL 50P7K with a simple frustration. Adding a fifth favourite meant giving up one of the first four. Today the row scrolls, you can have up to three rows, and seven favourites fit in the setup above. Choose **Добавить** at the end of the row to pin another app.
 
-## Explore the launcher
+## Try it on your TV
 
-| Screen | What you can do |
+**Tested on TCL 50P7K.** The interface is primarily in Russian. Other Android TV and Google TV devices running Android 12 or later are unverified. [Check compatibility](docs/compatibility.md).
+
+1. [Build the debug APK](docs/building.md) with JDK 17, Gradle 8.10.2 and Android SDK 35. This is a source release.
+2. [Install via USB or ADB](docs/installation.md). Open **One UI TV · 3.0** from Apps. That is the label for version 3.0.1.
+3. Test the arrows, **OK**, **Back** and system settings. If the TV offers a Home chooser, try it once before setting a default.
+
+> Keep the stock launcher enabled. [How to switch back](docs/restore.md).
+
+## 01　Your apps
+
+| **Find an app** | **Arrange your front row** |
 | --- | --- |
-| Home | Pick a clock, set one to three rows and rotate wallpapers |
-| Apps | Filter by category, search with the remote and restore hidden shortcuts |
-| Control panel | Change volume, launcher brightness and night schedule |
-| Device care | Review storage, memory and large apps. Clear the in-memory icon cache |
-| Ambient mode | Display a clock, artwork or photos selected with the system picker |
-| Playback | Control a compatible media session. Resume VoKino when progress data is available |
+| [![Find an app](docs/screens/02-apps.png)](docs/screens/02-apps.png) | [![Arrange your front row](docs/screens/25-editor.png)](docs/screens/25-editor.png) |
+| Pick a category with **OK**. Use **Page Up** and **Page Down** to move between pages. | Pick a tile with **OK**, move it with **← →**, then press **OK** again. Save with **Готово**. |
 
-## Device support
+## 02　After sunset
 
-Tested on **TCL 50P7K**. Other Android TV devices need verification. Some firmware restricts the Home key and HDMI controls. The launcher leaves system packages installed. No root required.
+| **Pick a look** | **Dim the launcher** |
+| --- | --- |
+| [![Pick a look](docs/screens/23-themes.png)](docs/screens/23-themes.png) | [![Dim the launcher](docs/screens/03-quick.png)](docs/screens/03-quick.png) |
+| Choose a wallpaper, accent and icon size. Set a rotation interval to change the backdrop automatically. | Open the control panel. Hold **OK** on **Ночь** to schedule night mode. Brightness applies inside the launcher. |
 
-[Compatibility](docs/compatibility.md) · [Remote and settings](docs/customization.md) · [Troubleshooting](docs/troubleshooting.md) · [Restore Home](docs/restore.md)
+## 03　Between films
 
-## Privacy
+| **Put music next to the gallery** | **Leave a picture on screen** |
+| --- | --- |
+| [![Put music next to the gallery](docs/screens/12-desktop.png)](docs/screens/12-desktop.png) | [![Leave a picture on screen](docs/screens/18-ambient.png)](docs/screens/18-ambient.png) |
+| The desktop pairs the photo gallery with playback controls for compatible players. | Set a clock, artwork or up to 24 personal photos. Press an arrow to return home. |
 
-The manifest requests no Internet permission. Notification access for media controls and usage access for app sizes are optional. Voice recognition and external players use their own services.
+*Captured on a TCL 50P7K at 1920 × 1080. Select a screenshot to open the original.*
 
-## Project
+## Three remote shortcuts
 
-[Changes](CHANGELOG.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [MIT for original code](LICENSE) · [Artwork and trademarks](THIRD_PARTY_NOTICES.md)
+- **Select the clock** to see free space, network status and playback.
+- **Hold OK on an app** for folders, renaming and hiding. Hiding keeps the app installed.
+- **Hold OK on Все приложения** to bring up the side panel.
 
-Independent community project. No affiliation with Samsung, Google or TCL.
+<details>
+<summary>Privacy and optional permissions</summary>
+
+The launcher requests no Internet permission. Notification access enables compatible media controls. Usage access enables app size reporting. Both are optional. Voice recognition and external players use their own services.
+
+</details>
+
+---
+
+[Troubleshooting](docs/troubleshooting.md) · [Report your TV model](https://github.com/Flush-s/One-UI-TV/issues/new?template=device.md) · [Contribute](CONTRIBUTING.md) · [Changes](CHANGELOG.md) · [Security](SECURITY.md)
+
+Independent project, unaffiliated with Samsung, Google or TCL. [Artwork and trademarks](THIRD_PARTY_NOTICES.md).
